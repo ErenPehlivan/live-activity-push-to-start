@@ -1,0 +1,44 @@
+name: iOS CI
+
+on:
+  push:
+    branches:
+      - main
+
+  pull_request:
+    branches:
+      - main
+
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Build iOS App
+    runs-on: macos-latest
+
+    defaults:
+      run:
+        working-directory: App
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Show Xcode Version
+        run: xcodebuild -version
+
+      - name: List Schemes
+        run: |
+          xcodebuild \
+            -project LiveActivityDemo.xcodeproj \
+            -list
+
+      - name: Build
+        run: |
+          xcodebuild \
+            -project LiveActivityDemo.xcodeproj \
+            -scheme LiveActivityDemo \
+            -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO \
+            clean build
