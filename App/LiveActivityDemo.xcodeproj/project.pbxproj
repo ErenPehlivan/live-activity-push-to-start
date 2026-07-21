@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		FD60ED48300F852300E49D7B /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FD60ED47300F852200E49D7B /* WidgetKit.framework */; };
+		FD60ED4A300F852300E49D7B /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FD60ED49300F852300E49D7B /* SwiftUI.framework */; };
+		FD60ED59300F852400E49D7B /* LiveActivityWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = FD60ED45300F852200E49D7B /* LiveActivityWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		FD60ED19300F586300E49D7B /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -21,13 +27,47 @@
 			remoteGlobalIDString = FD60ED0A300F586200E49D7B;
 			remoteInfo = LiveActivityDemo;
 		};
+		FD60ED57300F852400E49D7B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FD60ED03300F586200E49D7B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FD60ED44300F852200E49D7B;
+			remoteInfo = LiveActivityWidgetExtension;
+		};
 /* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		FD60ED5A300F852400E49D7B /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				FD60ED59300F852400E49D7B /* LiveActivityWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		FD60ED0B300F586200E49D7B /* LiveActivityDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LiveActivityDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		FD60ED18300F586300E49D7B /* LiveActivityDemoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LiveActivityDemoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		FD60ED22300F586300E49D7B /* LiveActivityDemoUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LiveActivityDemoUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		FD60ED45300F852200E49D7B /* LiveActivityWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = LiveActivityWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		FD60ED47300F852200E49D7B /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		FD60ED49300F852300E49D7B /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		FD60ED5D300F852400E49D7B /* Exceptions for "LiveActivityWidget" folder in "LiveActivityWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = FD60ED44300F852200E49D7B /* LiveActivityWidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		FD60ED0D300F586200E49D7B /* LiveActivityDemo */ = {
@@ -43,6 +83,14 @@
 		FD60ED25300F586300E49D7B /* LiveActivityDemoUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = LiveActivityDemoUITests;
+			sourceTree = "<group>";
+		};
+		FD60ED4B300F852300E49D7B /* LiveActivityWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				FD60ED5D300F852400E49D7B /* Exceptions for "LiveActivityWidget" folder in "LiveActivityWidgetExtension" target */,
+			);
+			path = LiveActivityWidget;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -69,6 +117,15 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		FD60ED42300F852200E49D7B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FD60ED4A300F852300E49D7B /* SwiftUI.framework in Frameworks */,
+				FD60ED48300F852300E49D7B /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -78,6 +135,8 @@
 				FD60ED0D300F586200E49D7B /* LiveActivityDemo */,
 				FD60ED1B300F586300E49D7B /* LiveActivityDemoTests */,
 				FD60ED25300F586300E49D7B /* LiveActivityDemoUITests */,
+				FD60ED4B300F852300E49D7B /* LiveActivityWidget */,
+				FD60ED46300F852200E49D7B /* Frameworks */,
 				FD60ED0C300F586200E49D7B /* Products */,
 			);
 			sourceTree = "<group>";
@@ -88,8 +147,18 @@
 				FD60ED0B300F586200E49D7B /* LiveActivityDemo.app */,
 				FD60ED18300F586300E49D7B /* LiveActivityDemoTests.xctest */,
 				FD60ED22300F586300E49D7B /* LiveActivityDemoUITests.xctest */,
+				FD60ED45300F852200E49D7B /* LiveActivityWidgetExtension.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		FD60ED46300F852200E49D7B /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				FD60ED47300F852200E49D7B /* WidgetKit.framework */,
+				FD60ED49300F852300E49D7B /* SwiftUI.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -102,10 +171,12 @@
 				FD60ED07300F586200E49D7B /* Sources */,
 				FD60ED08300F586200E49D7B /* Frameworks */,
 				FD60ED09300F586200E49D7B /* Resources */,
+				FD60ED5A300F852400E49D7B /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				FD60ED58300F852400E49D7B /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				FD60ED0D300F586200E49D7B /* LiveActivityDemo */,
@@ -163,6 +234,28 @@
 			productReference = FD60ED22300F586300E49D7B /* LiveActivityDemoUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
+		FD60ED44300F852200E49D7B /* LiveActivityWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FD60ED5E300F852400E49D7B /* Build configuration list for PBXNativeTarget "LiveActivityWidgetExtension" */;
+			buildPhases = (
+				FD60ED41300F852200E49D7B /* Sources */,
+				FD60ED42300F852200E49D7B /* Frameworks */,
+				FD60ED43300F852200E49D7B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				FD60ED4B300F852300E49D7B /* LiveActivityWidget */,
+			);
+			name = LiveActivityWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = LiveActivityWidgetExtension;
+			productReference = FD60ED45300F852200E49D7B /* LiveActivityWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -184,6 +277,9 @@
 						CreatedOnToolsVersion = 26.5;
 						TestTargetID = FD60ED0A300F586200E49D7B;
 					};
+					FD60ED44300F852200E49D7B = {
+						CreatedOnToolsVersion = 26.5;
+					};
 				};
 			};
 			buildConfigurationList = FD60ED06300F586200E49D7B /* Build configuration list for PBXProject "LiveActivityDemo" */;
@@ -203,6 +299,7 @@
 				FD60ED0A300F586200E49D7B /* LiveActivityDemo */,
 				FD60ED17300F586300E49D7B /* LiveActivityDemoTests */,
 				FD60ED21300F586300E49D7B /* LiveActivityDemoUITests */,
+				FD60ED44300F852200E49D7B /* LiveActivityWidgetExtension */,
 			);
 		};
 /* End PBXProject section */
@@ -223,6 +320,13 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		FD60ED20300F586300E49D7B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FD60ED43300F852200E49D7B /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -253,6 +357,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		FD60ED41300F852200E49D7B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -265,6 +376,11 @@
 			isa = PBXTargetDependency;
 			target = FD60ED0A300F586200E49D7B /* LiveActivityDemo */;
 			targetProxy = FD60ED23300F586300E49D7B /* PBXContainerItemProxy */;
+		};
+		FD60ED58300F852400E49D7B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FD60ED44300F852200E49D7B /* LiveActivityWidgetExtension */;
+			targetProxy = FD60ED57300F852400E49D7B /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -400,6 +516,7 @@
 				DEVELOPMENT_TEAM = RYD549LG8N;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -432,6 +549,7 @@
 				DEVELOPMENT_TEAM = RYD549LG8N;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -538,6 +656,66 @@
 			};
 			name = Release;
 		};
+		FD60ED5B300F852400E49D7B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = RYD549LG8N;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = LiveActivityWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = LiveActivityWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.erenpehlivan.opensource.LiveActivityDemo.LiveActivityWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FD60ED5C300F852400E49D7B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = RYD549LG8N;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = LiveActivityWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = LiveActivityWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.erenpehlivan.opensource.LiveActivityDemo.LiveActivityWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -573,6 +751,15 @@
 			buildConfigurations = (
 				FD60ED33300F586300E49D7B /* Debug */,
 				FD60ED34300F586300E49D7B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FD60ED5E300F852400E49D7B /* Build configuration list for PBXNativeTarget "LiveActivityWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FD60ED5B300F852400E49D7B /* Debug */,
+				FD60ED5C300F852400E49D7B /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
