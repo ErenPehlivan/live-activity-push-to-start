@@ -5,6 +5,7 @@
 //  Created by Eren Pehlivan on 21.07.2026.
 //
 
+
 import SwiftUI
 
 struct ContentView: View {
@@ -22,3 +23,5 @@ struct ContentView: View {
 #Preview {
     ContentView()
 }
+
+

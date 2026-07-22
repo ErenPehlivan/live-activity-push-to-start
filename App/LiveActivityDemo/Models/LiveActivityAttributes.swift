@@ -6,3 +6,16 @@
 //
 
 import Foundation
+import ActivityKit
+
+struct LiveActivityAttributes: ActivityAttributes {
+    var lineName: String
+    var stops: [String]
+    
+    struct ContentState: Codable, Hashable {
+        var currentStopIndex: Int
+        var progressToNextStop: Double
+        var estimatedMinutes: Int
+    }
+    
+}
